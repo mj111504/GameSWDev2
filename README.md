@@ -1,3 +1,5 @@
+과목: 게임소프트웨어개발2, 알고리즘
+
 Peace Home (Cat_and_Rat)
 Unreal Engine
 
@@ -7,3 +9,8 @@ Unreal Engine
 
 
 Level 중 MainLobby 에서 시작
+
+wasd, 스페이스바, 마우스 조작
+물건을 화면가운데 마우스 포인터에 두고 좌클릭시 물건을 들고 놓을 수 있음
+
+물건을 들고 옥상 가운데 or 차고지에 가져다 두면 난장판 게이지가 증가합니다
